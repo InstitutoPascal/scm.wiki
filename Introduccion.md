@@ -1,0 +1,2 @@
+
+El proyecto a desarrollar permitirá controlar y registrar el acceso de personal ajeno a una unidad militar. Llevara un estricto control de todas las personas que ingresan a la organización mediante un registro fotográfico digitalizado de todos y cada uno de los visitantes
